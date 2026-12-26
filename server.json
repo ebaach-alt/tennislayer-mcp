@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tennislayer/tennis",
+  "title": "TennisLayer — Tennis Data API",
+  "description": "Read-only tennis data MCP: 2.65M+ ATP/WTA/ITF matches, 37.7M+ validated points & live scores.",
+  "version": "0.1.1",
+  "websiteUrl": "https://tennislayer.com/docs.html#mcp",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "tennislayer-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "TENNISLAYER_API_KEY",
+          "description": "Your TennisLayer API key (free 5,000 units/month tier at https://tennislayer.com/login.html)",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "TENNISLAYER_BASE_URL",
+          "description": "Optional API base URL override (defaults to https://api.tennislayer.com)",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
